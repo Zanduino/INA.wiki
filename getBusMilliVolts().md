@@ -18,7 +18,7 @@ This value is directly read from the INA2xx registers and is not affected by the
       Serial.println("\".");
     } // of setup
     void loop() {
-      uint16_t BusMillivolts = INA.getBusMillivolts(true,0); // wait for conversion on device 0 to complete
+      uint16_t BusMillivolts = INA.getBusMilliVolts(); // wait for conversion on device 0 to complete
       Serial.print("Bus voltage is ");
       Serial.print((float)BusMillivolts/1000,3);
       Serial.print(" Volts\n");
