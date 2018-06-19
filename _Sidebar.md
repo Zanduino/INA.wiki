@@ -9,6 +9,7 @@
 [getShuntMicroVolts()](https://github.com/SV-Zanshin/INA/wiki/getShuntMicroVolts())  
 [getBusMicroAmps()](https://github.com/SV-Zanshin/INA/wiki/getBusMicroAmps())  
 [getBusMicroWatts()](https://github.com/SV-Zanshin/INA/wiki/getBusMicroWatts())  
+[getDeviceName()](https://github.com/SV-Zanshin/INA/wiki/getDeviceName())  
 
 ## Public Variables
 -none-
