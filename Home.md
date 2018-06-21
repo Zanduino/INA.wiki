@@ -20,7 +20,7 @@ The packages are small and a lot of work to solder, but fortunately there are no
 ## Library description
 The library locates all INA2xx devices on the I2C chain. Each device detected can be individually configured with 2 setup parameters describing the expected maximum amperage and the shunt/resistor values.  Since the INA2xx devices only measure bus and shunt voltages, these two Parameters allow the device's internal configuration to be set so that computed amperage and watts can also be retrieved.  
 These wiki pages describe the library calls and usage of the example programs.
-## Floating Point
+## Avoiding Floating Point
 Since the Arduino microprocessors do not have built-in floating point, any use of Floating point variables will require Software Emulation which is rather slow and increases program size significantly. Therefore great lengths have been taken to avoid the use of floating point in the library. To keep the original level of precision without loss but to allow the full range of voltages and amperes to be returned the amperage results are returned as 32-bit integers.
 
 Since the functionality differs between the supported devices there are some functions which will only work for certain devices.
