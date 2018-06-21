@@ -22,9 +22,9 @@ This function accepts a boolean argument which activates changing state detectio
                                              // Ohm's Law : .5V / .1 Ohm
     } // of setup
     void loop() {
-      uint16_t BusMillivolts = INA.getBusMilliVolts(); // wait for conversion on device 0 to complete
-      Serial.print("Bus voltage is ");
-      Serial.print((float)BusMillivolts/1000,3);
-      Serial.print(" Volts\n");
+      uint16_t ShuntMillivolts = INA.getShuntMilliVolts(); 
+      Serial.print("Shunt voltage is ");
+      Serial.print(ShuntMillivolts);
+      Serial.print(" milliVolts\n");
       delay(5000); // wait 5 seconds before next measurement        
     } // of main loop
