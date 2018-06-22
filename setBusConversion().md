@@ -16,10 +16,10 @@ The datasheets illustrates that longer measurement periods increase accuracy.
       INA.setMode(INA_MODE_CONTINUOUS_BUS); // only compute bus values
       INA.setBusConversion(5000); // set conversion time as close to 5ms as possible
     } // of setup
-void loop() {
-  uint16_t BusMillivolts = INA.getBusMillivolts();
-  Serial.print("Bus voltage is ");
-  Serial.print((float)BusMillivolts/1000,3);
-  Serial.print(" Volts\n");
-  delay(5000); // wait 5 seconds before next measurement        
-} // of main loop
+    void loop() {
+      uint16_t BusMillivolts = INA.getBusMillivolts();
+      Serial.print("Bus voltage is ");
+      Serial.print((float)BusMillivolts/1000,3);
+      Serial.print(" Volts\n");
+      delay(5000); // wait 5 seconds before next measurement        
+    } // of main loop
