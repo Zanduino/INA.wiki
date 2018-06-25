@@ -10,7 +10,7 @@ The quickest conversion rate is 148μs so the maximum measurement rate can be ~6
 While any number can be entered for the "averages" parameter, the value specified is rounded down the one of the following valid values for averaging:
 <table>
 <th>Averages</Th>
-<tr><td><u>1</u>(default)</td></tr>
+<tr><td><u>1</u> (default)</td></tr>
 <tr><td>4</td></tr>
 <tr><td>16</td></tr>
 <tr><td>64</td></tr>
