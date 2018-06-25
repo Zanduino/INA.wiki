@@ -7,7 +7,7 @@ The devices will have the following default settings upon restart:
 * Use a conversion speed of 1.1ms per Bus conversion
 * Use a conversion speed of 1.1ms per Shunt conversion
 * Continuously convert both Bus and Shunt measurements
-* Calibration Register recomputed according to values set with the corresponding [begin()](https://github.com/SV-Zanshin/INA226/wiki/begin()) prior to the reset.
+* Calibration Register recomputed according to values set with the corresponding [begin()](https://github.com/SV-Zanshin/INA/wiki/begin()) prior to the reset.
 
 ***
 
