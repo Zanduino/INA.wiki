@@ -29,20 +29,6 @@ This function returns a CHAR[7] string containing the device Name. The values ar
   <td>INA231</td>
   <td>INA231</td>
  </tr>
-
- <tr>
-  <td>INA233</td>
-  <td>INA233</td>
- </tr>
- <tr>
-  <td>INA250</td>
-  <td>INA250</td>
- </tr>
-
- <tr>
-  <td>INA253</td>
-  <td>INA253</td>
- </tr>
  <tr>
   <td>INA260</td>
   <td>INA260</td>
