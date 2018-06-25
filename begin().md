@@ -24,10 +24,14 @@ For example, a 200Amp / 50mV shunt which has a resistance of .25 mOhm and which 
 ***
 
 ### Example:
-    INA226_Class INA226(); // Instantiate the class
+    INA_Class INA(); // Instantiate the class
     void setup() {
-      INA226.begin(1,100000);  // 1A max current and a 0.1 Ohm shunt resistor 
-                               // Note that a power resistor should be used 
-                               // to dissipate sufficient generated heat, 
-                               // Watts = Amps² x Resistance (0.1W in this case)
+      INA.begin(1,100000);  // 1A max current and a 0.1 Ohm shunt resistor 
+                            // Note that a power resistor should be used 
+                            // to dissipate sufficient generated heat, 
+                            // Watts = Amps² x Resistance (0.1W in this case)
     } // of Setup
+
+    void loop() {
+       /* ... */
+    } // of main loop
