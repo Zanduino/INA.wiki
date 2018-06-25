@@ -1,6 +1,6 @@
 ## setMode(ModeValue[,deviceNumber]);
 
-The device specified in the optional parameter "deviceNumber" is set to the specified mode; if the parameter is not specifed then all INA2xx devices located are set to the specified mode.
+The device specified in the optional parameter "deviceNumber" is set to the specified mode; if the parameter is not specifed then all INA2xx devices located are set to the specified mode. The Mode names shown below in uppercase can be used directly in programs as they are defined as constants.
 
 The INA2xx devices have various operating modes.  The two main modes are "continuous" (the default) and "triggered". In continuous mode the devices performs measurements in the background and then places the results in the appropriate registers, then goes off and repeats the process. This means that new values are continually written to the registers without user interaction. The triggered mode will only perform measurements when explicitly triggered by the user.  Both of these modes have sub-modes which let conversions be limited to either the shunt measurements or the bus measurements or to both. The list of possible modes is as follows:
 <table>
