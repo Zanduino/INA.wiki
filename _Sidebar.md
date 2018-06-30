@@ -5,6 +5,7 @@
 
 ## Public Functions
 [begin()](https://github.com/SV-Zanshin/INA/wiki/begin())  
+[setI2CSpeed()](https://github.com/SV-Zanshin/INA/wiki/setI2CSpeed())  
 [getBusMilliVolts()](https://github.com/SV-Zanshin/INA/wiki/getBusMilliVolts())  
 [getShuntMicroVolts()](https://github.com/SV-Zanshin/INA/wiki/getShuntMicroVolts())  
 [getBusMicroAmps()](https://github.com/SV-Zanshin/INA/wiki/getBusMicroAmps())  
