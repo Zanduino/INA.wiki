@@ -5,7 +5,7 @@ The INA class instantiation has no parameters and does not actually perform any 
 ***
 
 ### Example:
-    INA226_Class INA(); // instantiate the class
+    INA_Class INA(); // instantiate the class
     /* Program code follows */
     INA.begin(1,100000); // +/- 1 Amp and a .1 Ohm resistor (.1 * 1000 * 1000 )
     /* Program code follows */
