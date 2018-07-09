@@ -8,4 +8,4 @@ This function accepts a boolean argument which activates changing state on the A
 ***
 
 ### Example:
-A complete example program using this call and _Arduino_ IDE pin-change interrupts can be found in the source code and documented at [BackgroundRead](https://github.com/SV-Zanshin/INA226/wiki/BackgroundRead)
+A complete example program using this call and _Arduino_ IDE pin-change interrupts can be found in the source code and documented at [BackgroundRead](https://github.com/SV-Zanshin/INA/wiki/BackgroundRead)
