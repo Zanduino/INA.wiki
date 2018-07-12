@@ -32,6 +32,11 @@ The INA2xx devices have various operating modes.  The two main modes are "contin
   <td>INA_MODE_POWER_DOWN</td>
  </tr>
  <tr>
+   <td>100</td>
+   <td>Power down mode with ADC turned off</td>
+   <td>INA_MODE_POWER_DOWN</td>
+ </tr>
+ <tr>
   <td>101</td>
   <td>Continuous shunt mode. Automatically perform shunt voltage measurements</td>
   <td>INA_MODE_CONTINUOUS_SHUNT</td>
