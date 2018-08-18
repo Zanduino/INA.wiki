@@ -6,19 +6,19 @@ The I2C bus defaults to the slowest speed, 100KHz. The INA devices allow for hig
 <th>Constant</th>
 <th>Speed</th>
 <tr>
- <td>I2C_STANDARD_MODE</td>
+ <td>INA_I2C_STANDARD_MODE</td>
  <td>100KHz</td>
 </tr>
 <tr>
- <td>I2C_FAST_MODE</td>
+ <td>INA_I2C_FAST_MODE</td>
  <td>400KHz</td>
 </tr>
 <tr>
- <td>I2C_FAST_MODE_PLUS</td>
+ <td>INA_I2C_FAST_MODE_PLUS</td>
  <td>1MHz</td>
 </tr>
 <tr>
- <td>I2C_HIGH_SPEED_MODE</td>
+ <td>INA_I2C_HIGH_SPEED_MODE</td>
  <td>3.4MHz</td>
 </tr>
 </table>
