@@ -1,4 +1,4 @@
-# INA2*xxx* Devices <img src="https://github.com/SV-Zanshin/INA/blob/master/images/horizontal_narrow.png" alt="INA" align="right" height="100px">
+# INA2*xxx* Devices <img src="https://github.com/SV-Zanshin/INA/blob/master/images/horizontal_narrow.png" alt="INA" align="right" height="50px">
 _Arduino_ library to access multiple INA2xx High-Side/Low-Side Bi-Directional I2C Current and Power Monitors.  Texas Instruments produces this family of power monitors and the library supports the following devices:
 
 | Device                                      | Max V | Package   | Shunt mV | Description | Tested |
