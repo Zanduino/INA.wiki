@@ -11,13 +11,14 @@ _Arduino_ library to access multiple INA2xx High-Side/Low-Side Bi-Directional I2
 | [INA231](http://www.ti.com/product/INA231) ([datasheet](http://www.ti.com/lit/ds/symlink/ina231.pdf)) | 28V | DSBGA-12 | ±81.92mV | Identical to INA226 | INA226 |
 | [INA260](http://www.ti.com/product/INA260) ([datasheet](http://www.ti.com/lit/ds/symlink/ina260.pdf)) | 36V | TSSOP 16p | n.a. | 2 mΩ shunt, ±15A             | Yes |
 | [INA3221](http://www.ti.com/product/INA3221) ([datasheet](http://www.ti.com/lit/ds/symlink/ina3221.pdf)) | 26V | VQFN(16) | ±163.8mV | 3 concurrent circuits | Yes |
-## Hardware layout
+## Hardware layout    
 <img src="https://github.com/SV-Zanshin/INA/blob/master/images/INA226.jpg" width="175" align="right"/>
 The packages are small and a lot of work to solder, but fortunately there are now several sources for breakout boards for the various devices which are worth it in time savings. My first test with a INA226 involved a blank breakout board, some solder paste, a frying pan, desoldering braid, a magnifying glass and quite a bit of time to set up the first breadboard.
-## Library description
-The library locates all INA2xx devices on the I2C chain. Each device detected can be individually configured with 2 setup parameters describing the expected maximum amperage and the shunt/resistor values.  Since the INA2xx devices only measure bus and shunt voltages, these two Parameters allow the device's internal configuration to be set so that computed amperage and watts can also be retrieved.  
-These wiki pages describe the library calls and usage of the example programs.
-## Avoiding Floating Point
+
+## Library description    
+The library locates all INA2xx devices on the I2C chain. The address and configuration information for each located device is stored in EEPROM and the maximum number of devices that the library supports depends upon how much EEPROM is available. Currently each devices takes 6 Bytes of storage. Each device detected can be individually configured with 2 setup parameters describing the expected maximum amperage and the shunt/resistor values.  Since the INA2xx devices only measure bus and shunt voltages, these two Parameters allow the device's internal configuration to be set so that computed amperage and watts can also be retrieved.  These wiki pages describe the library calls and usage of the example programs.
+
+## Avoiding Floating Point    
 Since the Arduino microprocessors do not have built-in floating point, any use of Floating point variables will require Software Emulation which is rather slow and increases program size significantly. Therefore great lengths have been taken to avoid the use of floating point in the library. To keep the original level of precision without loss but to allow the full range of voltages and amperes to be returned the amperage results are returned as 32-bit integers.
 
 Since the functionality differs between the supported devices there are some functions which will only work for certain devices.
