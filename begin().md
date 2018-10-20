@@ -35,3 +35,6 @@ For example, a 200Amp / 50mV shunt which has a resistance of .25 mOhm and which 
     void loop() {
        /* ... */
     } // of main loop
+
+## Esplora 2866 and Esplora 32
+Due to the way that I2C can be declared using these devices and that different pins from the standard SDA and SCL can be used, the library does not issue a "Wire.begin()" for them, but it is expected that the developer issues this call prior to calling the begin() method.
