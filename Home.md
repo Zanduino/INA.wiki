@@ -23,3 +23,4 @@ Since the Arduino microprocessors do not have built-in floating point, any use o
 
 Since the functionality differs between the supported devices there are some functions which will only work for certain devices.
 
+[![DOI](https://zenodo.org/badge/136879464.svg)](https://zenodo.org/badge/latestdoi/136879464)
