@@ -34,7 +34,7 @@ Note that the I2C bus speed should be that of the slowest device attached to the
                             // Note that a power resistor should be used 
                             // to dissipate sufficient generated heat, 
                             // Watts = Amps² x Resistance (0.1W in this case)
-       INA.setI2CSpeed(I2C_FAST_MODE_PLUS); // increase bus speed to 1MHz
+       INA.setI2CSpeed(INA_I2C_FAST_MODE_PLUS); // increase bus speed to 1MHz
     } // of Setup
 
     void loop() {
