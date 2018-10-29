@@ -62,10 +62,10 @@ The INA2xx devices have various operating modes.  The two main modes are "contin
       INA.begin(10,100000); // 10A max with a 0.1 Ohm shunt resistor
       INA.setMode(INA_MODE_CONTINUOUS_BUS); // only compute bus values for all devices
     } // of setup
-void loop() {
-  uint16_t BusMillivolts = INA.getBusMillivolts();
-  Serial.print("Bus voltage is ");
-  Serial.print((float)BusMillivolts/1000,3);
-  Serial.print(" Volts\n");
-  delay(5000); // wait 5 seconds before next measurement        
-} // of main loop
+    void loop() {
+      uint16_t BusMillivolts = INA.getBusMillivolts();
+      Serial.print("Bus voltage is ");
+      Serial.print((float)BusMillivolts/1000,3);
+      Serial.print(" Volts\n");
+      delay(5000); // wait 5 seconds before next measurement        
+    } // of main loop
