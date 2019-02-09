@@ -12,6 +12,7 @@
 [getShuntRaw()](https://github.com/SV-Zanshin/INA/wiki/getShuntRaw())  
 [getBusMicroAmps()](https://github.com/SV-Zanshin/INA/wiki/getBusMicroAmps())  
 [getBusMicroWatts()](https://github.com/SV-Zanshin/INA/wiki/getBusMicroWatts())  
+[getDeviceAddress()](https://github.com/SV-Zanshin/INA/wiki/getDeviceAddress())  
 [getDeviceName()](https://github.com/SV-Zanshin/INA/wiki/getDeviceName())  
 [setMode()](https://github.com/SV-Zanshin/INA/wiki/setMode())  
 [setAveraging()](https://github.com/SV-Zanshin/INA/wiki/setAveraging())  
