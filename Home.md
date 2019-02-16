@@ -26,4 +26,6 @@ Since the Arduino Atmel-based microprocessors do not have built-in floating poin
 
 Since the functionality differs between the supported INA2xx devices there are some functions which will only work for certain devices.
 
-[![DOI](https://zenodo.org/badge/136879464.svg)](https://zenodo.org/badge/latestdoi/136879464)
+## Documentation
+The documentation has been done using Doxygen and can be found at [doxygen documentation](https://sv-zanshin.github.io/INA/html/index.html)
+
