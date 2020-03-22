@@ -19,6 +19,8 @@ The maximum number of devices that the library supports is limited by microproce
 </tr>
 </table>
 
+_**Range Limitation:**_ Since the calibration register is a 16-bit one, it is possible to overflow when the MaxBusAmps are set to a value lower than (0.00512/ShuntR(Ω))
+
 For example, a 200Amp / 50mV shunt which has a resistance of .25 mOhm and which is initialized as "begin(200,250);" and a .1 Ohm resistor on a 10Amp circuit is initialized with "begin(10,100000);"
 
 ***
