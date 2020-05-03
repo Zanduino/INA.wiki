@@ -10,7 +10,7 @@ The maximum number of devices that the library supports is limited by microproce
 <tr>
  <td>Max Bus Amperage</td>
  <td>Amps</td>
- <td>This value is determined using <a href="https://en.wikipedia.org/wiki/Ohm's_law">Ohm's law</a> from maximum voltage and resistance of the shunt. Typically the value is given on the shunt, e.g. "Maximum 75mOhm at 10A". Correct setting of this value is important to correctly scale the readings.</td>
+ <td>This value is determined using <a href="https://en.wikipedia.org/wiki/Ohm's_law">Ohm's law</a> from maximum voltage and resistance of the shunt. Typically the value is given on the shunt, e.g. "Maximum 75mOhm at 10A". Correct setting of this value is important to correctly scale the readings. The range is from 1A to 1022A; this is used to compute the internal gain of the INA device to achieve an optimal accuracy.</td>
 </tr>
 <tr>
  <td>Resistance</td>
