@@ -13,7 +13,7 @@ If the system mode is set to triggered measurements rather than continuous ones 
       INA.begin(10,100000); // 10A and 0.1 Ohm shunt resistor generates 50mV max
     } // of setup
     void loop() {
-      int32_t busMicroWatts= INA.getBusMicroWatts(0); // get microwatts from device 0
+      int64_t busMicroWatts= INA.getBusMicroWatts(0); // get microwatts from device 0, changed from 32bits at v1.0.11
       Serial.print("Bus wattage is ");
       Serial.print((float)busMicroWatts/1000,3);
       Serial.print(" mW\n");
