@@ -22,11 +22,11 @@
 [waitForConversion()](https://github.com/SV-Zanshin/INA/wiki/waitForConversion())  
 [conversionFinished()](https://github.com/SV-Zanshin/INA/wiki/conversionFinished())  
 [alertOnConversion()](https://github.com/SV-Zanshin/INA/wiki/alertOnConversion())  
-[alertOnShuntOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnShuntOverVoltage())  
-[alertOnShuntUnderVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnShuntUnderVoltage())  
-[alertOnBusOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnBusOverVoltage())  
-[alertOnBusUnderVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnBusUnderVoltage())  
-[alertOnPowerOverLimit()](https://github.com/SV-Zanshin/INA/wiki/AlertOnPowerOverLimit())  
+[alertOnShuntOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/alertOnShuntOverVoltage())  
+[alertOnShuntUnderVoltage()](https://github.com/SV-Zanshin/INA/wiki/alertOnShuntUnderVoltage())  
+[alertOnBusOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/alertOnBusOverVoltage())  
+[alertOnBusUnderVoltage()](https://github.com/SV-Zanshin/INA/wiki/alertOnBusUnderVoltage())  
+[alertOnPowerOverLimit()](https://github.com/SV-Zanshin/INA/wiki/alertOnPowerOverLimit())  
 
 ## Public Variables
 -none-
