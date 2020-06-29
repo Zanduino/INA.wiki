@@ -21,7 +21,7 @@
 [reset()](https://github.com/SV-Zanshin/INA/wiki/reset())  
 [waitForConversion()](https://github.com/SV-Zanshin/INA/wiki/waitForConversion())  
 [conversionFinished()](https://github.com/SV-Zanshin/INA/wiki/conversionFinished())  
-[alertOnConversion()](https://github.com/SV-Zanshin/INA/wiki/alertOnConversion())  
+[AlertOnConversion()](https://github.com/SV-Zanshin/INA/wiki/alertOnConversion())  
 [AlertOnShuntOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnShuntOverVoltage())  
 [AlertOnShuntUnderVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnShuntUnderVoltage())  
 [AlertOnBusOverVoltage()](https://github.com/SV-Zanshin/INA/wiki/AlertOnBusOverVoltage())  
