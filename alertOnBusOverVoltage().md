@@ -1,4 +1,4 @@
-## AlertOnBusOverVoltage(State, millivolts [, deviceNumber]);
+## alertOnBusOverVoltage(State, millivolts [, deviceNumber]);
 
 This call is ignored for devices such as the INA219 which have no "ALERT" pin. It will Set, or UnSet, the alert pin functionality depending upon the setting of the "State" boolean Switch for the device given in "deviceNumber"; setting all devices which have an alert pin if the optional "deviceNumber" parameter is omitted.
 
@@ -18,7 +18,7 @@ This function accepts a boolean argument which activates changing state detectio
       Serial.print(" INA2xx devices, displaying data for device 0, a \"");
       Serial.print(INA.getDeviceName());
       Serial.println("\".");
-      INA.AlertOnBusOverVoltage(true;5000); // Set Alarm Pin when voltage is 5V and bus amperage exceeds 5A
+      INA.alertOnBusOverVoltage(true;5000); // Set Alarm Pin when voltage is 5V and bus amperage exceeds 5A
                                             // Ohm's Law : .5V / .1 Ohm
     } // of setup
     void loop() {
