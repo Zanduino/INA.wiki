@@ -1,4 +1,4 @@
-## AlertOnConversion(State [, deviceNumber]);
+## alertOnConversion(State [, deviceNumber]);
 
 This call is ignored for devices such as the INA219 which have no "ALERT" pin. It will Set, or UnSet, the alert pin functionality for the device given in "deviceNumber"; setting all devices which have an alert pin if the "deviceNumber" parameter is omitted.
 
