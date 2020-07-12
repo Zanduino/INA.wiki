@@ -29,7 +29,8 @@
 [alertOnPowerOverLimit()](https://github.com/SV-Zanshin/INA/wiki/alertOnPowerOverLimit())  
 
 ## Public Variables
--none-
+[_EEPROM_offset](https://github.com/SV-Zanshin/INA/wiki/_EEPROM_offset)  
+
 
 ## Example Programs
 [DisplayReadings.ino](https://github.com/SV-Zanshin/INA/wiki/DisplayReadings.ino)  
