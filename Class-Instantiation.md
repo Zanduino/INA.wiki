@@ -10,7 +10,8 @@ The [begin()](https://github.com/SV-Zanshin/INA/wiki/begin()) function call does
 
 ### Example:
     INA_Class INA();    // instantiate the class using EEPROM storage for INA device information
-    //INA_Class INA(6); // instantiate the class using no EEPROM but dynamic RAM for INA device information. This example reserves 120 bytes of RAM.
+    //INA_Class INA(6); // instantiate the class using no EEPROM but dynamic RAM for INA device information, 
+                        // this example reserves an additional 120 bytes of RAM but leaves EEPROM untouched
 
     /* Program code follows */
     INA.begin(1,100000); // +/- 1 Amp and a .1 Ohm resistor (.1 * 1000 * 1000 )
