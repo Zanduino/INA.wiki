@@ -1,8 +1,8 @@
 ## getShuntMicroVolts([deviceNumber]);
 
-This function returns the shunt voltage in microvolts of the specified "deviceNumber" device, defaulting to device 0 when the parameter is not specified. Each INA2xx has a defined LSB for shunt accuracy, typically 2.5 μV. The shunt voltage is returned as a signed 32-bit integer so that the full range is capable of being stored. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/SV-Zanshin/INA/wiki/setMode()) for details) then the next measurement cycle is triggered by this read.
+This function returns the shunt voltage in microvolts of the specified "deviceNumber" device, defaulting to device 0 when the parameter is not specified. Each INA2xx has a defined LSB for shunt accuracy, typically 2.5 μV. The shunt voltage is returned as a signed 32-bit integer so that the full range is capable of being stored. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/Zanduino/INA/wiki/setMode()) for details) then the next measurement cycle is triggered by this read.
 
-This value is directly read from the INA2xx registers and is not affected by the settings for calibration given in the [begin()](https://github.com/SV-Zanshin/INA/wiki/begin()) function call.
+This value is directly read from the INA2xx registers and is not affected by the settings for calibration given in the [begin()](https://github.com/Zanduino/INA/wiki/begin()) function call.
 
 ***
 

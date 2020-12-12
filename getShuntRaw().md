@@ -1,8 +1,8 @@
 ## getShuntRaw([deviceNumber]);
 
-This function returns the INA's raw measurement for the shunt for the specified "deviceNumber" device, defaulting to device 0 when the parameter is not specified. Each INA2xx has a defined LSB for shunt accuracy, typically 2.5 μV, this would need to be applied to the raw value in order to get a valid voltage reading (use [getShuntMicroVolts()](https://github.com/SV-Zanshin/INA/wiki/getShuntMicroVolts() to get this value). The raw value is as a signed 16-bit integer. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/SV-Zanshin/INA/wiki/setMode()) for details) then the next measurement cycle is triggered by this read.
+This function returns the INA's raw measurement for the shunt for the specified "deviceNumber" device, defaulting to device 0 when the parameter is not specified. Each INA2xx has a defined LSB for shunt accuracy, typically 2.5 μV, this would need to be applied to the raw value in order to get a valid voltage reading (use [getShuntMicroVolts()](https://github.com/Zanduino/INA/wiki/getShuntMicroVolts() to get this value). The raw value is as a signed 16-bit integer. If the system mode is set to triggered measurements rather than continuous ones (see [setMode()](https://github.com/Zanduino/INA/wiki/setMode()) for details) then the next measurement cycle is triggered by this read.
 
-This value is directly read from the INA2xx registers and is not affected by the settings for calibration given in the [begin()](https://github.com/SV-Zanshin/INA/wiki/begin()) function call.
+This value is directly read from the INA2xx registers and is not affected by the settings for calibration given in the [begin()](https://github.com/Zanduino/INA/wiki/begin()) function call.
 
 ***
 

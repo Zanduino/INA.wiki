@@ -5,7 +5,7 @@ Using this call allows controlling the program to only retrieve new measurements
 
 The INA2xx sets an internal flag when the currently running conversion has completed, and this function will not return until the computation has completed. It also resets the flag so that it can be set by the next conversion.
 
-Calling this function also clears the ALERT pin if that has been enabled with the [alertOnConversion()](https://github.com/SV-Zanshin/wiki/alertOnConversion()) function
+Calling this function also clears the ALERT pin if that has been enabled with the [alertOnConversion()](https://github.com/Zanduino/wiki/alertOnConversion()) function
 
 
 ***
