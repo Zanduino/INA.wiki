@@ -18,7 +18,7 @@ This function accepts a boolean argument which activates changing state detectio
       Serial.print(" INA2xx devices, displaying data for device 0, a \"");
       Serial.print(INA.getDeviceName());
       Serial.println("\".");
-      INA.alertOnShuntUnderVoltage(true;500); // Set Alarm Pin when voltage is 5V and bus amperage 
+      INA.alertOnShuntUnderVoltage(true,500); // Set Alarm Pin when voltage is 5V and bus amperage 
                                               // is less than 5A.   Ohm's Law : .5V / .1 Ohm
     } // of setup
     void loop() {
