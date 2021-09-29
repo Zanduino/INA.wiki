@@ -18,7 +18,7 @@ This function accepts a boolean argument which activates changing state detectio
       Serial.print(" INA2xx devices, displaying data for device 0, a \"");
       Serial.print(INA.getDeviceName());
       Serial.println("\".");
-      INA.alertOnPowerOverLimit(true;5000); // Set Alarm Pin when voltage is 5V and bus amperage exceeds 500mW
+      INA.alertOnPowerOverLimit(true,5000); // Set Alarm Pin when voltage is 5V and bus amperage exceeds 500mW
                                             // Ohm's Law : .5V / .1 Ohm
     } // of setup
     void loop() {
